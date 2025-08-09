@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{265FE8D0-2C88-4D70-99DB-4AE20C6A9E4E}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>MetalHasil.Dto</RootNamespace>
+    <AssemblyName>MetalHasil.Dto</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DBHelper">
+      <HintPath>..\Dependencies\DBHelper.dll</HintPath>
+    </Reference>
+    <Reference Include="MaterialSkin, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\MaterialSkin.0.2.1\lib\MaterialSkin.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Catalog.cs" />
+    <Compile Include="CatalogConvertion.cs" />
+    <Compile Include="Category.cs" />
+    <Compile Include="Class1.cs" />
+    <Compile Include="Cstm\CstmCatalogStock.cs" />
+    <Compile Include="Cstm\CstmDailyGrossProfit.cs" />
+    <Compile Include="Cstm\cstmHPH.cs" />
+    <Compile Include="Cstm\CstmHPP.cs" />
+    <Compile Include="Cstm\CstmMenu.cs" />
+    <Compile Include="Cstm\CstmSales.cs" />
+    <Compile Include="Cstm\CstmSalesPercustomerPerYear.cs" />
+    <Compile Include="Cstm\Piutang.cs" />
+    <Compile Include="Customer.cs" />
+    <Compile Include="CustomerAccountPayable.cs" />
+    <Compile Include="CustomerAccountReceivable.cs" />
+    <Compile Include="DataItem.cs" />
+    <Compile Include="Enums\DiscountType.cs" />
+    <Compile Include="personel.cs" />
+    <Compile Include="Language.cs" />
+    <Compile Include="Log.cs" />
+    <Compile Include="Menu.cs" />
+    <Compile Include="Parent.cs" />
+    <Compile Include="Privilege.cs" />
+    <Compile Include="Profile.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Purchase.cs" />
+    <Compile Include="PurchaseDetail.cs" />
+    <Compile Include="p_account_payable.cs" />
+    <Compile Include="p_account_recievable.cs" />
+    <Compile Include="Role.cs" />
+    <Compile Include="Sale.cs" />
+    <Compile Include="SaleDetail.cs" />
+    <Compile Include="SaleReturn.cs" />
+    <Compile Include="SaleReturnDetail.cs" />
+    <Compile Include="Settings.cs" />
+    <Compile Include="Supplier.cs" />
+    <Compile Include="SupplierAccountPayable.cs" />
+    <Compile Include="SupplierAccountReceivable.cs" />
+    <Compile Include="s_account_payable.cs" />
+    <Compile Include="s_account_recievable.cs" />
+    <Compile Include="Terminal.cs" />
+    <Compile Include="Unit.cs" />
+    <Compile Include="User.cs" />
+    <Compile Include="UserRole.cs" />
+    <Compile Include="Variable.cs" />
+    <Compile Include="vehicle.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="Properties\DataSources\CstmSale.datasource" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
